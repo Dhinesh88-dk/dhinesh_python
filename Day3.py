@@ -262,17 +262,36 @@
 
 '''14.check whether a number is: divisible by both 3 and 5, divisible only by 3, divisible only by5, not divisible by either.'''
 
-n = int(input("Enter a number: "))
+# n = int(input("Enter a number: "))
 
-if n % 3 ==0 and n % 5==0 :
-    print("The number is divisible by both 3 and 5.")
+# if n % 3 ==0 and n % 5==0 :
+#     print("The number is divisible by both 3 and 5.")
 
-elif n % 3==0 :
-    print("Divisible by 3")
+# elif n % 3==0 :
+#     print("Divisible by 3")
 
-elif n % 5==0 :
-    print("Divisible by 5")
+# elif n % 5==0 :
+#     print("Divisible by 5")
 
-else:
-    print("Both are not divisible")
+# else:
+#     print("Both are not divisible")
+
+'''15.calculate railway ticket fare based on age and class.'''
+'''age= below 5: free, 5-12:50% discount, 13-59: full fare, 60 and above:30% discount'''
+'''class(base fare)= sleeper: rs.200, AC: rs.500, First class: rs.1000'''
+
+
+
+
+
+
+
+'''===============================STUDENT MANAGEMENT SYSTEM==================================='''
+
+'''regno, name, department, college, email, mobile, 5subjects(10th), total marks, average, grade system
+   gradeA:bio/math, gradeB:cs/math, gradeC:cs/com, gradeD:CA/history'''
+   
+
+
+
     
