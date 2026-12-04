@@ -232,12 +232,12 @@
 
 '''12.to check whether a number is an Automorphic number.'''
 
-# num = int(input("Enter a number:"))
-# square = num * num
-# str_num = str(num)
-# str_square = str(square)
+num = int(input("Enter a number:"))
+square = num * num
+str_num = str(num)
+str_square = str(square)
 
-# if str_square.endswith(str_num):
-#     print(num, "is an Automorphic number.")
-# else:
-#     print(num, "is not an Automorphic number.")
+if str_square.endswith(str_num):
+    print(f"Automorphic{num}**2={square}")
+else:
+    print(num, "is not an Automorphic number.")
