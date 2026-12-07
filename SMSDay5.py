@@ -96,6 +96,6 @@
 #     total=total+int(n[i])
 # print(total)
 
-'''8.find the second-largest distinct digit in a given number.'''
+'''8.find the second-largest distinct digit in a given number.''' 
 
 
