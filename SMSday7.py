@@ -120,7 +120,7 @@ lst = [10, 50, 30, 40, 20]
 largest = second_largest = float('-inf')
 
 for i in lst:
-    if i < largest:
+    if i > largest:
         second_largest = largest
         largest = i
     elif i > second_largest and i != largest:
